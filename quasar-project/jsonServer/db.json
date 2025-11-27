@@ -1,0 +1,138 @@
+{
+  "autor": [
+    {
+      "nome": "Machado de Assis snatos",
+      "nacionalidade": "brasileira",
+      "data_nascimento": "1839-06-21",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "nome": "Clarice Lispector",
+      "nacionalidade": "brasileira",
+      "data_nascimento": "1920-12-10"
+    }
+  ],
+  "editora": [
+    {
+      "id": "2",
+      "nome": "Editora Record",
+      "cnpj": "98.765.432/0001-10"
+    },
+    {
+      "id": "3",
+      "nome": "HarperCollins Brasil",
+      "cnpj": "11.222.333/0001-44"
+    },
+    {
+      "id": "4",
+      "nome": "Intrínseca",
+      "cnpj": "55.666.777/0001-22"
+    },
+    {
+      "id": "5",
+      "nome": "DarkSide Books",
+      "cnpj": "99.888.777/0001-33"
+    }
+  ],
+  "livro": [
+    {
+      "id": "2",
+      "nome": "Dom Casmurro",
+      "ano": 1899,
+      "autorId": 2,
+      "editoraId": 2,
+      "disponivel": false,
+      "prateleira": "B2",
+      "estante": "1"
+    },
+    {
+      "id": "3",
+      "nome": "A Hora da Estrela",
+      "ano": 1977,
+      "autorId": 3,
+      "editoraId": 3,
+      "disponivel": true,
+      "prateleira": "C3",
+      "estante": "2"
+    },
+    {
+      "id": "9bee",
+      "nome": "dd",
+      "ano": 222,
+      "autorId": {
+        "id": "1",
+        "nome": "J.R.R. Tolkien",
+        "nacionalidade": "britânica",
+        "data_nascimento": "1892-01-03"
+      },
+      "editoraId": {
+        "id": "1",
+        "nome": "Companhia das Letras",
+        "cnpj": "12.345.678/0001-90"
+      },
+      "disponivel": true,
+      "prateleira": "2",
+      "estante": "2"
+    },
+    {
+      "id": "c9f2",
+      "nome": "felipe",
+      "ano": 2005,
+      "autorId": null,
+      "editoraId": null,
+      "disponivel": true,
+      "prateleira": "1",
+      "estante": "2"
+    },
+    {
+      "id": "5123",
+      "nome": "ss",
+      "ano": 2001,
+      "autorId": "2",
+      "editoraId": "2",
+      "disponivel": true,
+      "prateleira": "2",
+      "estante": "3"
+    }
+  ],
+  "usuario": [
+    {
+      "id": "1",
+      "nome": "João da Silva",
+      "cpf": "123.456.789-00",
+      "data_nascimento": "1990-05-20"
+    },
+    {
+      "id": "2",
+      "nome": "Maria Oliveira",
+      "cpf": "987.654.321-00",
+      "data_nascimento": "1985-10-08"
+    }
+  ],
+  "emprestimo": [
+    {
+      "id": "1",
+      "usuarioId": 1,
+      "livroId": 2,
+      "data_emprestimo": "2025-11-01",
+      "data_devolucao": "2025-11-10",
+      "devolvido": true
+    },
+    {
+      "id": "2",
+      "usuarioId": 2,
+      "livroId": 1,
+      "data_emprestimo": "2025-11-05",
+      "data_devolucao": null,
+      "devolvido": false
+    },
+    {
+      "id": "8243",
+      "usuarioId": "1",
+      "livroId": null,
+      "data_emprestimo": "2200-02-02",
+      "data_devolucao": "2222-02-02"
+    }
+  ]
+}
